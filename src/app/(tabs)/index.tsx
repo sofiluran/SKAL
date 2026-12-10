@@ -1,0 +1,87 @@
+
+import { View, Text, StyleSheet, Pressable, Image, ScrollView } from "react-native";
+import { useRouter } from "expo-router";
+import { Colors } from "../../styles/global";
+import AreaSection from "@/components/AreaSection";
+
+export default function Index() {
+  const router = useRouter();
+
+  return (
+    <ScrollView style={styles.container}>
+      <Text style={styles.logo}>SKÅL.</Text>
+
+      <View style={styles.hero}>
+        
+        <Text style={styles.title}>
+          Hitta din nästa favoritbar.
+        </Text>
+
+        <Text style={styles.description}>
+          Upptäck nya ställen, jämför priser och hitta rätt stämning.
+        </Text>
+
+        <Pressable
+          style={styles.button}
+          onPress={() => router.push("/map")}
+        >
+          <Text style={styles.buttonText}>
+            Utforska kartan →
+          </Text>
+        </Pressable>
+      </View>
+      <AreaSection />
+    </ScrollView>
+  );
+}
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: Colors.background,
+    padding: 24,
+    paddingTop: 65,
+  },
+  logo: {
+    fontSize: 32,
+    fontWeight: "bold",
+    color: Colors.burgundyDark,
+    marginBottom: 28,
+    letterSpacing: 2,
+    textAlign: "center",
+  },
+  hero: {
+    backgroundColor: Colors.burgundyDark,
+    borderRadius: 24,
+    padding: 24,
+    gap: 18,
+  },
+  eyebrow: {
+    color: Colors.gold,
+    fontSize: 12,
+    fontWeight: "bold",
+    letterSpacing: 2,
+  },
+  title: {
+    color: Colors.background,
+    fontSize: 36,
+    fontWeight: "bold",
+    lineHeight: 43,
+  },
+  description: {
+    color: Colors.backgroundSecondary,
+    fontSize: 16,
+    lineHeight: 24,
+  },
+  button: {
+    backgroundColor: Colors.orange,
+    padding: 16,
+    borderRadius: 12,
+    alignItems: "center",
+  },
+  buttonText: {
+    color: Colors.burgundyDark,
+    fontSize: 15,
+    fontWeight: "bold",
+  },
+});
