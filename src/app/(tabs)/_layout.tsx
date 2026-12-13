@@ -1,6 +1,6 @@
 import { Tabs } from "expo-router";
 import { Ionicons } from "@react-native-vector-icons/ionicons";
-import { FontAwesome5 } from "@react-native-vector-icons/fontawesome5";
+
 import { Colors } from "@/styles/global";
 import * as Haptics from 'expo-haptics';
 
@@ -27,9 +27,8 @@ export default function TabsLayout() {
 
           title: "Skål",
           tabBarIcon: ({ color, size }) => (
-            <FontAwesome5
-              name="glass-cheers"
-              iconStyle="solid"
+            <Ionicons
+              name="wine-outline"
               size={size}
               color={color}
             />

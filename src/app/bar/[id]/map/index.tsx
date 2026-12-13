@@ -1,7 +1,7 @@
 
 import { View, Text, StyleSheet, Pressable } from "react-native";
 import { bars } from "@/data/bars";
-import BarMap from "../../barMap";
+import BarMap from "@/components/barMap";
 import { useLocalSearchParams, useRouter } from "expo-router";
 import { Colors } from "@/styles/global";
 
