@@ -1,5 +1,5 @@
 import { area } from "@/data/area"
-import { Text, View, Image, ScrollView, StyleSheet } from "react-native"
+import { Text, View, Image, ScrollView, StyleSheet, Pressable } from "react-native"
 import { Colors } from "@/styles/global"
 import { bars } from "@/data/bars"
 import BarCard from "./BarCard"
@@ -9,8 +9,8 @@ type AreaNameProps = {
 }
 
 const AreaPage = ({ areaName }: AreaNameProps) => {
-  const selectedArea = area.find((item) => item.name === areaName)
-  const areaBars = bars.filter((bar) => bar.area === areaName)
+  const selectedArea = area.find((item) => item.id === areaName)
+  const areaBars = bars.filter((bar) => bar.area === selectedArea!.name)
 
   return (
     <View style={styles.container} >
@@ -36,7 +36,9 @@ const AreaPage = ({ areaName }: AreaNameProps) => {
             winePrice={bar.prices.wine}
             cocktail={bar.prices.cocktail}
             description={bar.description} 
-            image={bar.image}/>
+            image={bar.image}
+            id={bar.id}
+            />
         ))}
       </ScrollView>
 

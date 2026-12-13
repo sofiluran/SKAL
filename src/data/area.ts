@@ -20,7 +20,7 @@ export const area: Area[] = [
     id: "sodermalm",
     name: "Södermalm",
     image: require("../../assets/images/sodermalm.jpg"),
-    route: "/assets/images/sodermalm",
+    route: "/sodermalm",
     preposition: "på"
   },
   {

@@ -3,16 +3,17 @@ import { View, Text, StyleSheet, Pressable, Image, ScrollView } from "react-nati
 import { useRouter } from "expo-router";
 import { Colors } from "../../styles/global";
 import AreaSection from "@/components/AreaSection";
+import * as Haptics from "expo-haptics"
 
 export default function Index() {
   const router = useRouter();
 
   return (
-    <ScrollView style={styles.container}>
+    <ScrollView style={styles.container} contentContainerStyle={{ paddingBottom: 100 }}>
       <Text style={styles.logo}>SKÅL.</Text>
 
       <View style={styles.hero}>
-        
+
         <Text style={styles.title}>
           Hitta din nästa favoritbar.
         </Text>
@@ -23,7 +24,7 @@ export default function Index() {
 
         <Pressable
           style={styles.button}
-          onPress={() => router.push("/map")}
+          onPress={() => { Haptics.selectionAsync(); router.push("/map") }}
         >
           <Text style={styles.buttonText}>
             Utforska kartan →
@@ -41,6 +42,7 @@ const styles = StyleSheet.create({
     backgroundColor: Colors.background,
     padding: 24,
     paddingTop: 65,
+    paddingBottom: 40,
   },
   logo: {
     fontSize: 32,

@@ -1,4 +1,6 @@
-export const bars = [
+import { BarType } from "@/types/types";
+
+export const bars: BarType[] = [
   {
     "id": "1",
     "name": "Retro Bar & Restaurant",
@@ -199,5 +201,105 @@ export const bars = [
     },
     "image": null,
     "isFavorite": false
-  }
+  }, 
+  {
+  "id": "11",
+  "name": "Tyge & Sessil",
+  "area": "Östermalm",
+  "address": "Brahegatan 4",
+  "coordinates": {
+    "latitude": 59.3365,
+    "longitude": 18.0772
+  },
+  "category": "Vinbar",
+  "vibe": ["natural-wine", "cozy", "social"],
+  "description": "Avslappnad vinbar med fokus på naturviner från mindre producenter runt om i världen.",
+  "prices": {
+    "beer": 75,
+    "wine": 150,
+    "cocktail": 160
+  },
+  "image": null,
+  "isFavorite": false
+},
+{
+  "id": "12",
+  "name": "Lucy's Flower Shop",
+  "area": "Östermalm",
+  "address": "Birger Jarlsgatan 20",
+  "coordinates": {
+    "latitude": 59.3373,
+    "longitude": 18.0732
+  },
+  "category": "Cocktailbar",
+  "vibe": ["intimate", "creative", "speakeasy"],
+  "description": "Intim cocktailbar med speakeasy-känsla och kreativa drinkar med spännande ingredienser.",
+  "prices": {
+    "beer": 85,
+    "wine": 125,
+    "cocktail": 190
+  },
+  "image": null,
+  "isFavorite": false
+},
+{
+  "id": "13",
+  "name": "Stjärtilleriet",
+  "area": "Östermalm",
+  "address": "Artillerigatan 13",
+  "coordinates": {
+    "latitude": 59.3333,
+    "longitude": 18.0833
+  },
+  "category": "Cocktailbar",
+  "vibe": ["playful", "creative", "social"],
+  "description": "Lekfull cocktailbar med experimentella drinkar, spännande smakkombinationer och DJ-kvällar.",
+  "prices": {
+    "beer": 79,
+    "wine": 120,
+    "cocktail": 175
+  },
+  "image": null,
+  "isFavorite": false
+},
+{
+  "id": "14",
+  "name": "Sessanta",
+  "area": "Östermalm",
+  "address": "Karlavägen 60",
+  "coordinates": {
+    "latitude": 59.3374,
+    "longitude": 18.0907
+  },
+  "category": "Vinbar",
+  "vibe": ["italian", "cozy", "social"],
+  "description": "Italiensk vinbar med fokus på italienska viner, pasta och smårätter i en avslappnad miljö.",
+  "prices": {
+    "beer": 75,
+    "wine": 145,
+    "cocktail": 160
+  },
+  "image": null,
+  "isFavorite": false
+},
+{
+  "id": "15",
+  "name": "Tilt",
+  "area": "Östermalm",
+  "address": "Nybrogatan 16",
+  "coordinates": {
+    "latitude": 59.3355,
+    "longitude": 18.0789
+  },
+  "category": "Cocktailbar",
+  "vibe": ["social", "playful", "casual"],
+  "description": "Social cocktailbar med drinkar, mat, biljard och shuffleboard. Passar bra för en kväll med vänner.",
+  "prices": {
+    "beer": 75,
+    "wine": 115,
+    "cocktail": 155
+  },
+  "image": null,
+  "isFavorite": false
+},
 ]

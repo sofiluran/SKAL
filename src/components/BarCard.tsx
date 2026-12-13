@@ -1,5 +1,9 @@
-import { View, Text, StyleSheet, Image, ImageSourcePropType } from "react-native"
+import { View, Text, StyleSheet, Image, ImageSourcePropType, Pressable } from "react-native"
 import { Colors } from "@/styles/global"
+import { useRouter } from "expo-router"
+import { Ionicons } from "@react-native-vector-icons/ionicons";
+import { useFavourites } from "@/context/favouritesContext";
+import * as Haptics from "expo-haptics"
 
 type BarCardProps = {
   name: string,
@@ -9,18 +13,39 @@ type BarCardProps = {
   winePrice: number,
   cocktail: number,
   description: string,
-  image: ImageSourcePropType | null
+  image: ImageSourcePropType | null,
+  id: string,
 }
 
-const BarCard = ({ name, category, adress, beerPrice, winePrice, cocktail, description, image }: BarCardProps) => {
-  return (
-    <View style={styles.card}>
-      {image ? (
-        <Image source={image} style={styles.image} />
-      ) : (
-        <Image source={require("../../assets/images/placeholder.jpg")} style={styles.image} />
+const BarCard = ({ name, category, adress, beerPrice, winePrice, cocktail, description, image, id }: BarCardProps) => {
+  const { favourites, setFavourites } = useFavourites();
+  const isFavourite = favourites.includes(id);
+  const router = useRouter();
 
-      )}
+  return (
+    <Pressable style={styles.card} onPress={() => { Haptics.selectionAsync(); router.push(`/bar/${id}`) }}>
+      <View style={styles.imageContainer}>
+        {image ? (
+          <Image source={image} style={styles.image} />
+        ) : (
+          <Image source={require("../../assets/images/placeholder.jpg")} style={styles.image} />
+
+        )}
+        <Pressable style={styles.heart} onPress={() => {
+          Haptics.selectionAsync()
+          if (isFavourite) {
+            setFavourites(favourites.filter((favourite) => favourite !== id))
+          } else {
+            setFavourites([...favourites, id])
+          }
+        }}>
+          <Ionicons
+            name={isFavourite ? "heart" : "heart-outline"}
+            size={26}
+            color={isFavourite ? Colors.orange : Colors.burgundy}
+          />
+        </Pressable>
+      </View>
 
       <Text style={styles.name}>{name}</Text>
       <Text style={styles.category}>{category}</Text>
@@ -42,8 +67,8 @@ const BarCard = ({ name, category, adress, beerPrice, winePrice, cocktail, descr
       <Text style={styles.description}>{description}</Text>
 
 
-
-    </View>
+      <Text style={styles.readMore}>Läs mer →</Text>
+    </Pressable>
   )
 }
 
@@ -96,8 +121,25 @@ const styles = StyleSheet.create({
     height: 160,
     borderRadius: 12,
     marginBottom: 12,
-    
+
   },
+  readMore: {
+    color: Colors.burgundy,
+    fontWeight: "bold",
+    marginTop: 12,
+    textAlign: "right",
+  },
+  heart: {
+    position: "absolute",
+    top: 10,
+    right: 10,
+    backgroundColor: Colors.background,
+    padding: 8,
+    borderRadius: 50,
+  },
+  imageContainer: {
+    position: "relative",
+  }
 })
 
 export default BarCard
