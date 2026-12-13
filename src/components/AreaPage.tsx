@@ -1,5 +1,5 @@
 import { area } from "@/data/area"
-import { Text, View, Image, ScrollView, StyleSheet, Pressable } from "react-native"
+import { Text, View, Image, ScrollView, StyleSheet, Pressable, } from "react-native"
 import { Colors } from "@/styles/global"
 import { bars } from "@/data/bars"
 import BarCard from "./BarCard"
@@ -25,7 +25,9 @@ const AreaPage = ({ areaName }: AreaNameProps) => {
           </>
         )}
       </View>
-      <ScrollView style={{flex: 1}}>
+      <ScrollView
+        style={{ flex: 1 }
+        }>
         {areaBars.map((bar) => (
           <BarCard
             key={bar.id}
@@ -35,15 +37,13 @@ const AreaPage = ({ areaName }: AreaNameProps) => {
             beerPrice={bar.prices.beer}
             winePrice={bar.prices.wine}
             cocktail={bar.prices.cocktail}
-            description={bar.description} 
+            description={bar.description}
             image={bar.image}
             id={bar.id}
-            />
+          />
         ))}
       </ScrollView>
-
     </View>
-
 
   )
 }
@@ -53,9 +53,10 @@ const styles = StyleSheet.create({
   container: {
     flex: 1,
     backgroundColor: Colors.background,
+    paddingBottom: 20
   },
   hero: {
-    height: 320,
+    height: 250,
     position: "relative",
     overflow: "hidden",
     borderBottomLeftRadius: 24,

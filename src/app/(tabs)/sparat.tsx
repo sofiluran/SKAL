@@ -3,6 +3,7 @@ import { Colors } from "@/styles/global"
 import { bars } from "@/data/bars"
 import BarCard from "@/components/BarCard"
 import { useFavourites } from "@/context/favouritesContext"
+import { Ionicons } from "@react-native-vector-icons/ionicons";
 
 
 const Sparat = () => {
@@ -11,10 +12,12 @@ const Sparat = () => {
 
   return (
     <ScrollView style={styles.container}>
-      <Text style={styles.title}>Mina sparade ställen</Text>
+
+      <Text style={styles.title}>Favoriter</Text>
       <Text style={styles.subtitle}>
         Dina favoritbarer samlade på ett ställe.
       </Text>
+
 
       {savedBars.length > 0 ? (
         savedBars.map((bar) => (
@@ -32,7 +35,7 @@ const Sparat = () => {
           />
         ))
       ) : (
-        <Text>Inga favoriter ännu</Text>
+        <Text style={styles.subtitle}>Inga favoriter ännu</Text>
       )}
 
     </ScrollView>
@@ -44,18 +47,23 @@ const styles = StyleSheet.create({
   container: {
     flex: 1,
     backgroundColor: Colors.background,
-    padding: 20,
-    paddingTop: 60,
+    paddingHorizontal: 20,
+    paddingTop: 65,
   },
   title: {
-    fontSize: 28,
+    fontSize: 30,
     fontWeight: "bold",
     color: Colors.burgundyDark,
+    letterSpacing: -0.5,
+    alignSelf: "center"
   },
   subtitle: {
-    fontSize: 15,
+    fontSize: 18,
     color: Colors.burgundy,
-    marginTop: 8,
+    marginTop: 10,
+    lineHeight: 23,
+    marginBottom: 28,
+    alignSelf: "center",
   },
 })
 

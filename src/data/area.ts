@@ -44,4 +44,40 @@ export const area: Area[] = [
     route: "/vasastan",
     preposition: "i"
   },
+  {
+    id: "liljeholmen",
+    name: "Liljeholmen",
+    image: require("../../assets/images/liljeholmen.jpg"),
+    route: "/liljeholmen",
+    preposition: "i"
+  },
+  {
+    id: "aspudden",
+    name: "Aspudden",
+    image: require("../../assets/images/aspudden.jpg"),
+    route: "/aspudden",
+    preposition: "i"
+  },
+  {
+    id: "midsommarkransen",
+    name: "Midsommarkransen",
+    image: require("../../assets/images/midsommarkransen.jpg"),
+    route: "/midsommarkransen",
+    preposition: "i"
+  },
+  {
+    id: "grondal",
+    name: "Gröndal",
+    image: require("../../assets/images/grondal.jpg"),
+    route: "/grondal",
+    preposition: "i"
+  },
+  {
+    id: "hammarbysjostad",
+    name: "Hammarby Sjöstad",
+    image: require("../../assets/images/hammarbysjostad.jpg"),
+    route: "/hammarbysjostad",
+    preposition: "i"
+  },
+
 ];

@@ -7,6 +7,7 @@ import { useState } from "react";
 import { BarType } from "@/types/types";
 import { Colors } from "@/styles/global";
 import * as Haptics from "expo-haptics"
+import { Ionicons } from "@react-native-vector-icons/ionicons";
 
 const Map = () => {
   const router = useRouter();
@@ -26,13 +27,29 @@ const Map = () => {
         {bars.map((bar) => (
           <Marker
             key={bar.id}
-            onPress={() => { Haptics.selectionAsync(); setSelectedBar(bar) }}
+            onPress={() => {
+              Haptics.selectionAsync()
+              setSelectedBar(bar)
+            }}
             coordinate={{
               latitude: bar.coordinates.latitude,
               longitude: bar.coordinates.longitude,
             }}
             stopPropagation
-          />
+          >
+            <View
+              style={[
+                selectedBar?.id === bar.id && styles.selectedMarker,
+              ]}
+            >
+              <Ionicons
+                name="wine-outline"
+                size={25}
+                color={Colors.burgundy}
+              />
+            </View>
+          </Marker>
+
         ))}
       </MapView>
 
@@ -91,6 +108,9 @@ const styles = StyleSheet.create({
     fontWeight: "bold",
     marginTop: 16,
     textAlign: "right",
+  },
+  selectedMarker: {
+    transform: [{ scale: 1.3 }],
   },
 })
 
