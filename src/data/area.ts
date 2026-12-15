@@ -1,12 +1,6 @@
 import { ImageSourcePropType } from "react-native";
+import { Area } from "@/types/types";
 
-export type Area = {
-  id: string,
-  name: string,
-  image: ImageSourcePropType,
-  route: string,
-  preposition: string,
-};
 
 export const area: Area[] = [
   {

@@ -20,7 +20,6 @@ export const bars: BarType[] = [
     },
 
     image: null,
-    isFavorite: false
   },
   {
     id: "2",
@@ -40,7 +39,6 @@ export const bars: BarType[] = [
       cocktail: 125
     },
     image: null,
-    isFavorite: false
   },
   {
     id: "3",
@@ -60,7 +58,6 @@ export const bars: BarType[] = [
       cocktail: 165
     },
     image: null,
-    isFavorite: false
   },
   {
     id: "4",
@@ -80,7 +77,6 @@ export const bars: BarType[] = [
       cocktail: 139
     },
     image: null,
-    isFavorite: false
   },
   {
     id: "5",
@@ -100,7 +96,6 @@ export const bars: BarType[] = [
       cocktail: 145
     },
     image: null,
-    isFavorite: false
   },
   {
     id: "6",
@@ -120,7 +115,6 @@ export const bars: BarType[] = [
       cocktail: 149
     },
     image: null,
-    isFavorite: false
   },
   {
     id: "7",
@@ -140,7 +134,6 @@ export const bars: BarType[] = [
       cocktail: 155
     },
     image: null,
-    isFavorite: false
   },
   {
     id: "8",
@@ -160,7 +153,6 @@ export const bars: BarType[] = [
       cocktail: 155
     },
     image: null,
-    isFavorite: false
   },
   {
     id: "9",
@@ -180,7 +172,6 @@ export const bars: BarType[] = [
       cocktail: 159
     },
     image: null,
-    isFavorite: false
   },
   {
     id: "10",
@@ -200,7 +191,6 @@ export const bars: BarType[] = [
       cocktail: 135
     },
     image: null,
-    isFavorite: false
   }, 
   {
     id: "11",
@@ -220,7 +210,6 @@ export const bars: BarType[] = [
       cocktail: 160
     },
     image: null,
-    isFavorite: false
   },
   {
     id: "12",
@@ -240,7 +229,6 @@ export const bars: BarType[] = [
       cocktail: 190
     },
     image: null,
-    isFavorite: false
   },
   {
     id: "13",
@@ -260,7 +248,6 @@ export const bars: BarType[] = [
       cocktail: 175
     },
     image: null,
-    isFavorite: false
   },
   {
     id: "14",
@@ -280,7 +267,6 @@ export const bars: BarType[] = [
       cocktail: 160
     },
     image: null,
-    isFavorite: false
   },
   {
     id: "15",
@@ -300,7 +286,6 @@ export const bars: BarType[] = [
       cocktail: 155
     },
     image: null,
-    isFavorite: false
   },
   {
     id: "16",
@@ -320,7 +305,6 @@ export const bars: BarType[] = [
       cocktail: 145
     },
     image: null,
-    isFavorite: false
   },
   {
     id: "17",
@@ -340,7 +324,6 @@ export const bars: BarType[] = [
       cocktail: 175
     },
     image: null,
-    isFavorite: false
   },
   {
     id: "18",
@@ -360,7 +343,6 @@ export const bars: BarType[] = [
       cocktail: 155
     },
     image: null,
-    isFavorite: false
   },
   {
     id: "19",
@@ -380,7 +362,6 @@ export const bars: BarType[] = [
       cocktail: 160
     },
     image: null,
-    isFavorite: false
   },
   {
     id: "20",
@@ -400,7 +381,6 @@ export const bars: BarType[] = [
       cocktail: 145
     },
     image: null,
-    isFavorite: false
   },
   {
     id: "21",
@@ -420,7 +400,6 @@ export const bars: BarType[] = [
       cocktail: 125
     },
     image: null,
-    isFavorite: false
   },
   {
     id: "22",
@@ -440,7 +419,6 @@ export const bars: BarType[] = [
       cocktail: 145
     },
     image: null,
-    isFavorite: false
   },
   {
     id: "23",
@@ -460,7 +438,6 @@ export const bars: BarType[] = [
       cocktail: 155
     },
     image: null,
-    isFavorite: false
   },
   {
     id: "24",
@@ -480,6 +457,5 @@ export const bars: BarType[] = [
       cocktail: 165
     },
     image: null,
-    isFavorite: false
   },
 ]

@@ -17,7 +17,13 @@ export type BarType = {
     wine: number;
     cocktail: number;
   };
-  currency?: string;
   image: ImageSourcePropType | null;
-  isFavorite: boolean;
+};
+
+export type Area = {
+  id: string,
+  name: string,
+  image: ImageSourcePropType,
+  route: string,
+  preposition: string,
 };

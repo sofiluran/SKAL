@@ -1,56 +1,66 @@
-# Welcome to your Expo app 👋
+# Skål – Stockholm Bar Guide 🍷
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Skål is a mobile app that helps users discover bars in Stockholm. Explore different areas of the city, find new places to visit, view bar details and save your favourite bars.
 
-## Get started
+The project is built with React Native and Expo as part of my frontend development studies at Futuregames.
 
-1. Install dependencies
+## Features
+
+- **Explore areas** – Discover bars in different areas of Stockholm.
+- **Bar details** – View information about each bar, including its address, category, description and prices.
+- **Interactive map** – Find bars geographically and select markers to explore individual places.
+- **Favourites** – Save bars and access them from the saved section.
+- **Share bars** – Share bar recommendations with others.
+
+## Tech Stack
+
+- React Native
+- Expo
+- Expo Router
+- TypeScript
+- React Context API
+- React Native Maps
+- Ionicons
+- Expo Haptics
+
+## Getting Started
+
+### What you need
+
+- Node.js
+- npm
+- Expo Go (if you want to test the app on your phone)
+
+### Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/sofiluran/SKAL.git
+   ```
+
+2. Navigate to the project folder:
+
+   ```bash
+   cd skal-react-native
+   ```
+
+3. Install dependencies:
 
    ```bash
    npm install
    ```
 
-2. Start the app
+4. Start the development server:
 
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+Follow the instructions in the terminal to open the app on your device or simulator.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## Project Status
 
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+Skål is currently under development. New features, improvements and responsive layouts may be added as the project evolves.
 
-## Get a fresh project
 
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
-
-### Other setup steps
-
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.

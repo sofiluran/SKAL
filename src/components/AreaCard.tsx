@@ -28,16 +28,23 @@ const styles = StyleSheet.create({
   },
   image: {
     width: "100%",
-    height: 125,
+    height: 135,
   },
   label: {
-    padding: 12,
+    paddingVertical: 14,
+    paddingHorizontal: 8,
     backgroundColor: Colors.burgundy,
+    alignItems: "center",
+    justifyContent: "center",
+    minHeight: 40,
+
   },
   name: {
     color: Colors.background,
-    fontSize: 15,
+    fontSize: 14,
     fontWeight: "bold",
+    textAlign: "center",
+    letterSpacing: 0.3,
   },
 })
 

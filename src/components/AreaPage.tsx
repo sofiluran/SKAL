@@ -4,11 +4,8 @@ import { Colors } from "@/styles/global"
 import { bars } from "@/data/bars"
 import BarCard from "./BarCard"
 
-type AreaNameProps = {
-  areaName: string
-}
 
-const AreaPage = ({ areaName }: AreaNameProps) => {
+const AreaPage = ({ areaName }: {areaName : string}) => {
   const selectedArea = area.find((item) => item.id === areaName)
   const areaBars = bars.filter((bar) => bar.area === selectedArea!.name)
 

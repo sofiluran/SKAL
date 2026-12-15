@@ -1,14 +1,26 @@
 
-import { View, Text, StyleSheet, Pressable } from "react-native";
+import { View, Text, StyleSheet, Pressable, Linking, Platform } from "react-native";
 import { bars } from "@/data/bars";
 import BarMap from "@/components/barMap";
 import { useLocalSearchParams, useRouter } from "expo-router";
 import { Colors } from "@/styles/global";
+import * as Haptics from "expo-haptics";
 
 const BarMapPage = () => {
   const { id } = useLocalSearchParams();
   const selectedBar = bars.find((bar) => bar.id === id);
   const router = useRouter();
+  const openInMaps = () => {
+    if (!selectedBar) return;
+
+    const { longitude, latitude } = selectedBar.coordinates
+
+    const url = Platform.OS === "ios"
+      ? `http://maps.apple.com/?daddr=${latitude},${longitude}`
+      : `https://www.google.com/maps/dir/?api=1&destination=${latitude},${longitude}`
+
+    Linking.openURL(url);
+  }
 
   return (
     <View style={styles.container}>
@@ -54,6 +66,9 @@ const BarMapPage = () => {
                 </Text>
               </View>
             </View>
+            <Pressable style={styles.mapsButton} onPress={() => { Haptics.selectionAsync(), openInMaps() }}>
+              <Text style={styles.mapsButtonText}>Vägbeskrivning →</Text>
+            </Pressable>
           </View>
         </>
       ) : (
@@ -143,6 +158,19 @@ const styles = StyleSheet.create({
   price: {
     color: Colors.gold,
     fontSize: 19,
+    fontWeight: "bold",
+  },
+  mapsButton: {
+    backgroundColor: Colors.orange,
+    paddingVertical: 14,
+    borderRadius: 12,
+    marginTop: 24,
+    alignItems: "center",
+  },
+
+  mapsButtonText: {
+    color: Colors.burgundyDark,
+    fontSize: 15,
     fontWeight: "bold",
   },
 });

@@ -48,6 +48,22 @@ export default function TabsLayout() {
           ),
         }}
       />
+
+      <Tabs.Screen
+        name="vibe"
+        options={{
+          title: "Vibe",
+          tabBarIcon: ({ color, size, focused }) => (
+            <Ionicons
+              name={focused ? "sparkles" : "sparkles-outline"}
+              color={color}
+              size={size}
+            />
+          ),
+        }}
+      />
+
+
       <Tabs.Screen
         name="sparat"
         options={{
@@ -61,8 +77,6 @@ export default function TabsLayout() {
             />
           ),
         }} />
-
-
     </Tabs>
   );
 }
