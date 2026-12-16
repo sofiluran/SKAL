@@ -8,7 +8,6 @@ type FavouritesContextType = {
 
 export const FavouritesContext = createContext<FavouritesContextType | null>(null)
 
-
 const saveFavourites = async (favourites: string[]) => {
   await AsyncStorage.setItem("favourites", JSON.stringify(favourites));
 }

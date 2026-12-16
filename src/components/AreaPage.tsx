@@ -1,11 +1,10 @@
 import { area } from "@/data/area"
-import { Text, View, Image, ScrollView, StyleSheet, Pressable, } from "react-native"
+import { Text, View, Image, ScrollView, StyleSheet } from "react-native"
 import { Colors } from "@/styles/global"
 import { bars } from "@/data/bars"
 import BarCard from "./BarCard"
 
-
-const AreaPage = ({ areaName }: {areaName : string}) => {
+const AreaPage = ({ areaName }: { areaName: string }) => {
   const selectedArea = area.find((item) => item.id === areaName)
   const areaBars = bars.filter((bar) => bar.area === selectedArea!.name)
 
@@ -41,10 +40,8 @@ const AreaPage = ({ areaName }: {areaName : string}) => {
         ))}
       </ScrollView>
     </View>
-
   )
 }
-
 
 const styles = StyleSheet.create({
   container: {
@@ -58,7 +55,6 @@ const styles = StyleSheet.create({
     overflow: "hidden",
     borderBottomLeftRadius: 24,
     borderBottomRightRadius: 24,
-
   },
   heroimage: {
     width: "100%",
@@ -85,8 +81,5 @@ const styles = StyleSheet.create({
     marginTop: 8,
   },
 })
-
-
-
 
 export default AreaPage

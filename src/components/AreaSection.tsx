@@ -14,7 +14,6 @@ const AreaSection = () => {
       <View style={styles.grid}>
         {area.map((area) => <AreaCard key={area.id} name={area.name} image={area.image} onPress={() => { Haptics.selectionAsync(); router.push(`/${area.id}` as any) }} />)}
       </View>
-
     </View>
   )
 }
@@ -36,6 +35,5 @@ const styles = StyleSheet.create({
     gap: 12,
   },
 });
-
 
 export default AreaSection

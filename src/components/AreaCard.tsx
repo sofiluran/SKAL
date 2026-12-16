@@ -11,7 +11,6 @@ const AreaCard = ({ name, image, onPress }: AreaCardProps) => {
   return (
     <Pressable style={styles.card} onPress={onPress}>
       <Image source={image} style={styles.image} />
-
       <View style={styles.label}>
         <Text style={styles.name}>{name}</Text>
       </View>
@@ -37,7 +36,6 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
     minHeight: 40,
-
   },
   name: {
     color: Colors.background,

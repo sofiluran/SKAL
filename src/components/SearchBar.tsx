@@ -15,8 +15,7 @@ const SearchBar = ({ searchBar, onChange }: SearchBarProps) => {
         style={styles.input}
         placeholder="Sök efter en bar"
         value={searchBar}
-        onChangeText={onChange}
-      />
+        onChangeText={onChange} />
     </View>
   )
 }

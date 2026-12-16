@@ -1,19 +1,16 @@
-import { View, Text, StyleSheet, ScrollView, Pressable } from "react-native";
+import { View, Text, StyleSheet, ScrollView } from "react-native";
 import { Colors } from "@/styles/global";
 import VibeCard from "@/components/VibeCard";
 import { vibes } from "@/data/vibe";
-import { bars } from "@/data/bars";
 import { useRouter } from "expo-router";
 
 export default function Vibe() {
   const router = useRouter();
-
   const handlePress = (value: string) => {
     router.push({
       pathname: "/(tabs)/vibe/[value]",
       params: { value },
     });
-
   }
 
   return (
@@ -21,7 +18,6 @@ export default function Vibe() {
       <Text style={styles.title}>
         Vad är du sugen på ikväll?
       </Text>
-
       <Text style={styles.description}>
         Alla kvällar är olika. Hitta en bar som matchar din vibe.
       </Text>
@@ -31,8 +27,7 @@ export default function Vibe() {
             <VibeCard
               name={vibe.title}
               image={vibe.image}
-              onPress={() => handlePress(vibe.value)}
-            />
+              onPress={() => handlePress(vibe.value)}/>
           </View>
         ))}
       </View>

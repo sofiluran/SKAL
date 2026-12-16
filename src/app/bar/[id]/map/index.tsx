@@ -10,6 +10,7 @@ const BarMapPage = () => {
   const { id } = useLocalSearchParams();
   const selectedBar = bars.find((bar) => bar.id === id);
   const router = useRouter();
+ 
   const openInMaps = () => {
     if (!selectedBar) return;
 
@@ -31,14 +32,12 @@ const BarMapPage = () => {
             longitude={selectedBar.coordinates.longitude}
             name={selectedBar.name}
           />
-
           <Pressable
             style={styles.backButton}
             onPress={() => router.back()}
           >
             <Text style={styles.backButtonText}>← Tillbaka</Text>
           </Pressable>
-
           <View style={styles.infoCard}>
             <Text style={styles.barName}>{selectedBar.name}</Text>
             <Text style={styles.category}>{selectedBar.category}</Text>
@@ -82,7 +81,6 @@ const styles = StyleSheet.create({
   container: {
     flex: 1,
   },
-
   backButton: {
     position: "absolute",
     top: 60,
@@ -93,13 +91,11 @@ const styles = StyleSheet.create({
     paddingHorizontal: 18,
     borderRadius: 12,
   },
-
   backButtonText: {
     color: Colors.background,
     fontSize: 15,
     fontWeight: "bold",
   },
-
   infoCard: {
     position: "absolute",
     bottom: 30,
@@ -110,51 +106,43 @@ const styles = StyleSheet.create({
     borderRadius: 22,
     zIndex: 2,
   },
-
   infoLabel: {
     color: Colors.orange,
     fontSize: 11,
     fontWeight: "bold",
     letterSpacing: 2,
   },
-
   barName: {
     color: Colors.background,
     fontSize: 25,
     fontWeight: "bold",
     marginTop: 6,
   },
-
   category: {
     color: Colors.mutedRose,
     fontSize: 14,
     marginTop: 4,
   },
-
   divider: {
     height: 1,
     backgroundColor: Colors.burgundy,
     marginVertical: 16,
   },
-
   address: {
     color: Colors.background,
     fontSize: 14,
   },
-
   prices: {
     flexDirection: "row",
     justifyContent: "space-between",
     marginTop: 20,
   },
-
   priceLabel: {
     color: Colors.mutedRose,
     fontSize: 11,
     fontWeight: "bold",
     marginBottom: 5,
   },
-
   price: {
     color: Colors.gold,
     fontSize: 19,
@@ -167,7 +155,6 @@ const styles = StyleSheet.create({
     marginTop: 24,
     alignItems: "center",
   },
-
   mapsButtonText: {
     color: Colors.burgundyDark,
     fontSize: 15,

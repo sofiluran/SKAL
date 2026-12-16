@@ -24,8 +24,7 @@ export default function Index() {
         </Text>
         <Pressable
           style={styles.button}
-          onPress={() => { Haptics.selectionAsync(); router.push("/map") }}
-        >
+          onPress={() => { Haptics.selectionAsync(); router.push("/map") }}>
           <Text style={styles.buttonText}>
             Utforska kartan →
           </Text>

@@ -23,7 +23,6 @@ const BarPage = () => {
           longitude={selectedBar.coordinates.longitude}
           id={selectedBar.id}
         />
-
       ) : (
         <Text>Oj, baren hittades inte!</Text>
       )

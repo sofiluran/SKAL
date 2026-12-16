@@ -29,7 +29,6 @@ const BarCard = ({ name, category, adress, beerPrice, winePrice, cocktail, descr
           <Image source={image} style={styles.image} />
         ) : (
           <Image source={require("../../assets/images/placeholder.jpg")} style={styles.image} />
-
         )}
         <Pressable style={styles.heart} onPress={() => {
           Haptics.selectionAsync()
@@ -65,8 +64,6 @@ const BarCard = ({ name, category, adress, beerPrice, winePrice, cocktail, descr
         </View>
       </View>
       <Text style={styles.description}>{description}</Text>
-
-
       <Text style={styles.readMore}>Läs mer →</Text>
     </Pressable>
   )
@@ -121,7 +118,6 @@ const styles = StyleSheet.create({
     height: 160,
     borderRadius: 12,
     marginBottom: 12,
-
   },
   readMore: {
     color: Colors.burgundy,

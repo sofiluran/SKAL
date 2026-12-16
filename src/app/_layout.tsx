@@ -1,7 +1,6 @@
 import { FavouritesProvider } from "@/context/favouritesContext";
 import { Stack } from "expo-router";
 
-
 export default function RootLayout() {
   return (
     <FavouritesProvider>

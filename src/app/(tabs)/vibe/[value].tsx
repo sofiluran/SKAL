@@ -1,4 +1,4 @@
-import { View, Text, StyleSheet, ScrollView } from "react-native";
+import { Text, StyleSheet, ScrollView } from "react-native";
 import { useLocalSearchParams } from "expo-router";
 import { bars } from "@/data/bars";
 import { vibes } from "@/data/vibe";
@@ -15,7 +15,6 @@ const ChosenVibe = () => {
       <Text style={styles.title}>
         {selectedVibe?.title}
       </Text>
-
       {filteredBars.length > 0 ? (
         filteredBars.map((bar) =>
           <BarCard
@@ -36,10 +35,8 @@ const ChosenVibe = () => {
             Vi hittade inga barer för den här viben ännu.
           </Text>
         )}
-
     </ScrollView>
   )
-
 }
 
 const styles = StyleSheet.create({

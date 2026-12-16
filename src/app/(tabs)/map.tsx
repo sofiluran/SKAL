@@ -52,7 +52,6 @@ const Map = () => {
 
         ))}
       </MapView>
-
       {selectedBar && (
         <Pressable onPress={() => { Haptics.selectionAsync(); router.push(`/bar/${selectedBar.id}`) }} style={styles.infoCard}>
           <Text style={styles.barName}>{selectedBar.name}</Text>
@@ -61,7 +60,6 @@ const Map = () => {
           <Text style={styles.readMore}>Läs mer →</Text>
         </Pressable>
       )}
-
     </View>
   )
 }
@@ -83,25 +81,21 @@ const styles = StyleSheet.create({
     borderRadius: 22,
     elevation: 5,
   },
-
   barName: {
     color: Colors.background,
     fontSize: 23,
     fontWeight: "bold",
   },
-
   category: {
     color: Colors.orange,
     fontSize: 14,
     marginTop: 5,
   },
-
   address: {
     color: Colors.mutedRose,
     fontSize: 14,
     marginTop: 8,
   },
-
   readMore: {
     color: Colors.gold,
     fontSize: 15,

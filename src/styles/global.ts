@@ -1,6 +1,3 @@
-import { StyleSheet } from "react-native";
-
-
 export const Colors = {
   background: "#FBE9D0",
   backgroundSecondary: "#EBD3B3",
@@ -16,11 +13,3 @@ export const Colors = {
 
   white: "#FFFFFF",
 };
-
-
-export const globalStyles = StyleSheet.create ({
-  container: {},
-  title: {},
-  
-
-})

@@ -4,7 +4,6 @@ const VibeLayout = () => {
   return (
     <Stack screenOptions={{ headerShown: false }}/>
   )
-
 }
 
 export default VibeLayout

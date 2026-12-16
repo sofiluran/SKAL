@@ -19,7 +19,7 @@ type BarDetailsProps = {
   id: string,
 }
 
-const BarDetails = ({ name, category, address, description, image, beerPrice, winePrice, cocktailPrice, latitude, longitude, id }: BarDetailsProps) => {
+const BarDetails = ({ name, category, address, description, image, beerPrice, winePrice, cocktailPrice, id }: BarDetailsProps) => {
   const router = useRouter();
   return (
     <View style={styles.container}>
@@ -38,25 +38,23 @@ const BarDetails = ({ name, category, address, description, image, beerPrice, wi
           <Text style={styles.priceLabel}>Öl</Text>
           <Text style={styles.price}>{beerPrice} kr</Text>
         </View>
-
         <View style={styles.priceBox}>
           <Text style={styles.priceLabel}>Vin</Text>
           <Text style={styles.price}>{winePrice} kr</Text>
         </View>
-
         <View style={styles.priceBox}>
           <Text style={styles.priceLabel}>Cocktail</Text>
           <Text style={styles.price}>{cocktailPrice} kr</Text>
         </View>
       </View>
+
       <Pressable style={styles.mapButton} onPress={() => { Haptics.selectionAsync(); router.push(`/bar/${id}/map`) }}>
         <Text style={styles.mapButtonText}>Visa på karta →</Text>
       </Pressable>
       <ShareButton
         name={name}
         adress={address}
-        description={description}
-      />
+        description={description} />
     </View>
   )
 }
@@ -117,7 +115,6 @@ const styles = StyleSheet.create({
     fontSize: 14,
     marginBottom: 8,
   },
-
   price: {
     color: Colors.gold,
     fontSize: 20,
@@ -130,14 +127,11 @@ const styles = StyleSheet.create({
     alignItems: "center",
     marginTop: 28,
   },
-
   mapButtonText: {
     color: Colors.burgundyDark,
     fontSize: 16,
     fontWeight: "bold",
   },
-
-
 })
 
 export default BarDetails

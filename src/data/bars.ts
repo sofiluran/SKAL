@@ -18,7 +18,6 @@ export const bars: BarType[] = [
       wine: 89,
       cocktail: 135
     },
-
     image: null,
   },
   {
