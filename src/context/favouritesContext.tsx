@@ -15,10 +15,8 @@ const saveFavourites = async (favourites: string[]) => {
 
 const getFavourites = async () => {
   const favourites = await AsyncStorage.getItem("favourites");
-
   return favourites ? JSON.parse(favourites) : [];
 }
-
 
 export const FavouritesProvider = ({ children }: { children: React.ReactNode }) => {
   const [favourites, setFavourites] = useState<string[]>([])

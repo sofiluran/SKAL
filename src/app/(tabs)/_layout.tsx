@@ -1,6 +1,5 @@
 import { Tabs } from "expo-router";
 import { Ionicons } from "@react-native-vector-icons/ionicons";
-
 import { Colors } from "@/styles/global";
 import * as Haptics from 'expo-haptics';
 
@@ -24,7 +23,6 @@ export default function TabsLayout() {
       <Tabs.Screen
         name="index"
         options={{
-
           title: "Skål",
           tabBarIcon: ({ color, size }) => (
             <Ionicons
@@ -33,7 +31,6 @@ export default function TabsLayout() {
               color={color}
             />
           ),
-
         }} />
       <Tabs.Screen
         name="map"
@@ -46,9 +43,7 @@ export default function TabsLayout() {
               size={size}
             />
           ),
-        }}
-      />
-
+        }} />
       <Tabs.Screen
         name="vibe"
         options={{
@@ -60,14 +55,10 @@ export default function TabsLayout() {
               size={size}
             />
           ),
-        }}
-      />
-
-
+        }}/>
       <Tabs.Screen
         name="sparat"
         options={{
-
           title: "Sparat",
           tabBarIcon: ({ color, size, focused }) => (
             <Ionicons
