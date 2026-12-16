@@ -1,15 +1,23 @@
 # Skål – Stockholm Bar Guide 🍷
 
-Skål is a mobile app that helps users discover bars in Stockholm. Explore different areas of the city, find new places to visit, view bar details and save your favourite bars.
+Skål is a mobile application that helps users discover bars in Stockholm. Explore different areas of the city, search for specific bars, discover places based on atmosphere, view bar details and save your favourite bars.
 
 The project is built with React Native and Expo as part of my frontend development studies at Futuregames.
+
+# Live Demo
+
+The web version of Skål is available here:
+
+https://skal-stockholm.expo.app/
 
 ## Features
 
 - **Explore areas** – Discover bars in different areas of Stockholm.
+- **Search** – Search for specific bars.
 - **Bar details** – View information about each bar, including its address, category, description and prices.
 - **Interactive map** – Find bars geographically and select markers to explore individual places.
-- **Favourites** – Save bars and access them from the saved section.
+- **Vibe** – Discover bars based on different atmospheres and categories.
+- **Favourites** – Save bars and access them from the saved section. 
 - **Share bars** – Share bar recommendations with others.
 
 ## Tech Stack
@@ -19,7 +27,10 @@ The project is built with React Native and Expo as part of my frontend developme
 - Expo Router
 - TypeScript
 - React Context API
+- AsyncStorage
 - React Native Maps
+- React Native Linking API
+- React Native Share API
 - Ionicons
 - Expo Haptics
 
@@ -29,7 +40,7 @@ The project is built with React Native and Expo as part of my frontend developme
 
 - Node.js
 - npm
-- Expo Go (if you want to test the app on your phone)
+- Expo Go (to test the app on your phone)
 
 ### Installation
 
@@ -61,6 +72,7 @@ Follow the instructions in the terminal to open the app on your device or simula
 
 ## Project Status
 
-Skål is currently under development. New features, improvements and responsive layouts may be added as the project evolves.
+Skål is a functional project that is still under development. The web version is published using Expo Hosting, while the mobile application can be tested locally using Expo Go.
 
+The bar information currently consists of placeholder data and has not been verified.
 
